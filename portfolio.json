@@ -1,0 +1,182 @@
+{
+  "headline": "I love solving real-world problems with AI.",
+  "intro": "Cloud architect and SRE lead in Wellington, New Zealand. 18+ years across AWS, GCP and Azure, from a NOC desk at AOL to running ~150 Kubernetes clusters for DataStax. Today I'm building Yantra, a cloud, DevOps and AI consultancy.",
+  "companies": [
+    {
+      "name": "Yantra NZ",
+      "short": "Yantra",
+      "logo": "yantra",
+      "url": "https://yantra.nz/",
+      "note": "Founder"
+    },
+    {
+      "name": "ASB Bank",
+      "short": "ASB",
+      "logo": "asb",
+      "url": "https://www.asb.co.nz/"
+    },
+    {
+      "name": "Bank of New Zealand",
+      "short": "BNZ",
+      "logo": "bnz",
+      "url": "https://www.bnz.co.nz/"
+    },
+    {
+      "name": "DataStax",
+      "short": "DataStax",
+      "logo": "datastax",
+      "url": "https://www.datastax.com/",
+      "note": "now part of IBM"
+    },
+    {
+      "name": "InternetNZ",
+      "short": "InternetNZ",
+      "logo": "internetnz",
+      "url": "https://internetnz.nz/"
+    },
+    {
+      "name": "EROAD",
+      "short": "EROAD",
+      "logo": "eroad",
+      "url": "https://www.eroad.co.nz/"
+    },
+    {
+      "name": "Apigee",
+      "short": "Apigee",
+      "logo": "apigee",
+      "url": "https://cloud.google.com/apigee",
+      "note": "now part of Google"
+    },
+    {
+      "name": "AOL",
+      "short": "AOL",
+      "logo": "aol",
+      "url": "https://www.aol.com/",
+      "note": "now part of Bending Spoons",
+      "logoHeight": 28
+    }
+  ],
+  "certLogos": {
+    "AWS Certified Solutions Architect – Professional": "aws",
+    "Certified Kubernetes Administrator (CKA)": "kubernetes",
+    "HashiCorp Certified: Terraform Associate (003)": "terraform",
+    "AWS Certified SysOps Administrator": "aws",
+    "Achieving Personal and Professional Success Specialization": "wharton",
+    "ICAgile Certified Professional": "icagile",
+    "Red Hat Certified Engineer (RHEL 5)": "redhat"
+  },
+  "facts": [
+    {
+      "value": "~150",
+      "text": "Kubernetes clusters run across AWS, GCP and Azure at DataStax"
+    },
+    {
+      "value": "99.9%+",
+      "text": "availability held for Cassandra-as-a-Service on that estate"
+    },
+    {
+      "value": "30%",
+      "text": "less on-call toil after a toil-reduction programme I led"
+    },
+    {
+      "value": "10+",
+      "text": "bank teams shipping on their own on ASB's Data Serving Layer"
+    }
+  ],
+  "work": [
+    {
+      "org": "Yantra NZ",
+      "logo": "yantra",
+      "years": "Founder",
+      "title": "Building Yantra, a cloud and AI consultancy",
+      "body": "I founded Yantra in Wellington to help enterprises with cloud architecture, DevOps automation, API integration, Kubernetes and data engineering.",
+      "result": "I advocate for private, on-premises AI for enterprises where data residency matters."
+    },
+    {
+      "org": "DataStax",
+      "logo": "datastax",
+      "years": "2022 – 2024",
+      "title": "Cassandra-as-a-Service on three clouds",
+      "body": "Operated and extended Astra on a global Kubernetes estate. Wrote features in Go and Terraform, moved Helm deployments to ArgoCD GitOps, and led the four-person APAC production engineering team with SLOs and error budgets.",
+      "result": "99.9%+ availability on ~150 clusters, with an estimated 30% cut in on-call toil."
+    },
+    {
+      "org": "Bank of New Zealand",
+      "logo": "bnz",
+      "years": "2017 – 2025",
+      "title": "Integration and data platforms for BNZ",
+      "body": "Three stints: subject matter expert for the Apigee and Axway integration platform, then AWS EMR for financial crime analytics on Terraform Cloud, then Airflow on AKS, Snowflake, and Kong Gateway with Spring Boot and MuleSoft.",
+      "result": "Data teams self-provision Snowflake and Airflow; the first AWS Solutions Architect Professional in BNZ's wider tech team."
+    },
+    {
+      "org": "Apigee",
+      "logo": "apigee",
+      "years": "2011 – 2016",
+      "title": "Running Apigee Edge across seven AWS regions",
+      "body": "Automated production deployments with GoCD, managed configuration with Puppet and Ansible, automated customer provisioning with Terraform, and moved customers onto multi-region architecture.",
+      "result": "Deployments went from days to hours, with minimal downtime."
+    }
+  ],
+  "services": [
+    {
+      "name": "AI solutions",
+      "text": "RAG pipelines, agentic workflows, LLM integration, and evaluation and observability."
+    },
+    {
+      "name": "AI infrastructure",
+      "text": "GPU compute, model serving and inference, vector databases, and on-premises AI on NVIDIA DGX."
+    },
+    {
+      "name": "Multi-cloud architecture",
+      "text": "Architecture, migration and operations on AWS, Google Cloud, Azure and IBM Cloud."
+    },
+    {
+      "name": "IBM watsonx",
+      "text": "watsonx.data, watsonx.ai, watsonx.governance and watsonx.orchestrate."
+    },
+    {
+      "name": "API and integration",
+      "text": "Apigee, MuleSoft, Kong, API security and governance, and developer portals."
+    },
+    {
+      "name": "Kubernetes and CNCF",
+      "text": "Kubernetes deployments, service mesh, container security and CNCF tooling."
+    },
+    {
+      "name": "DevOps and CI/CD",
+      "text": "CI/CD pipelines, Infrastructure as Code, automated testing and deployment automation."
+    },
+    {
+      "name": "Cloud migration",
+      "text": "Assessments, re-platforming, data and database migration, and post-migration tuning."
+    },
+    {
+      "name": "Data engineering",
+      "text": "Snowflake, Databricks, dbt and Astronomer Airflow, with governed ELT pipelines."
+    }
+  ],
+  "certDetails": {
+    "AWS Certified Solutions Architect – Professional": {
+      "expires": "2022-07-29",
+      "id": "Validation number 2E7QQKQ2ENB11GGG",
+      "pdf": "/certificates/aws-solutions-architect-professional.pdf"
+    },
+    "Certified Kubernetes Administrator (CKA)": {
+      "id": "Certificate ID LF-zi4mfsr6pd",
+      "pdf": "/certificates/certified-kubernetes-administrator.pdf"
+    },
+    "HashiCorp Certified: Terraform Associate (003)": {
+      "expires": "2026-05-28",
+      "id": "Exam HCTA0-003",
+      "pdf": "/certificates/terraform-associate-003.pdf"
+    },
+    "Achieving Personal and Professional Success Specialization": {
+      "id": "Four courses: Success, Improving Communication Skills, Influence, Leading the Life You Want",
+      "pdf": "/certificates/wharton-personal-professional-success.pdf"
+    },
+    "Red Hat Certified Engineer (RHEL 5)": {
+      "id": "Certificate number 805008720832952",
+      "pdf": "/certificates/red-hat-certified-engineer-rhel5.pdf"
+    }
+  }
+}

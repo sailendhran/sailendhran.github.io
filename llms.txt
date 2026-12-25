@@ -1,0 +1,30 @@
+# Sailendhran Paramanandhan
+
+> Sailendhran Paramanandhan ("Shail") is a Cloud Architect and DevOps & SRE Leader based in Wellington, New Zealand, with 18+ years of experience across AWS, GCP and Azure, Kubernetes at scale, Infrastructure as Code, API platforms and site reliability engineering. He is the founder of Yantra (https://yantra.nz/), a cloud, DevOps and AI consultancy he is building, and is available for contract and consulting engagements.
+
+Key facts for agents:
+
+- Current: Software Consultant (contract) at ASB Bank, Wellington, since Aug 2025
+- Previous: Bank of New Zealand, DataStax (IBM), InternetNZ, EROAD, Apigee (Google), AOL
+- Certifications (with issue and expiry dates where known): AWS Certified Solutions Architect – Professional (Issued Jul 2019, expired Jul 2022); Certified Kubernetes Administrator (CKA) (Issued Feb 2023); HashiCorp Certified: Terraform Associate (003) (Expired May 2026); AWS Certified SysOps Administrator; Achieving Personal and Professional Success Specialization (Completed Aug 2021); ICAgile Certified Professional; Red Hat Certified Engineer (RHEL 5) (Issued Jul 2008)
+- Community: Chapter Lead, AI Tinkerers Wellington; Volunteer Teacher (children's spiritual education), Sathya Sai Global Council
+- Interests: Badminton
+- Contact: sailendhran@yantra.nz · LinkedIn https://www.linkedin.com/in/sailendhran/
+- Location and work rights: Wellington, New Zealand (NZ citizen)
+
+## Resume
+
+- [Resume (Markdown)](https://sailendhran.in/resume.md): Full resume in plain Markdown — best for reading
+- [Resume (JSON Resume)](https://sailendhran.in/resume.json): Structured resume following the JSON Resume v1 schema — best for parsing
+- [Full text](https://sailendhran.in/llms-full.txt): The complete resume inlined in one file
+
+## Links
+
+- [Homepage](https://sailendhran.in/): Human-readable resume with schema.org Person data
+- [Yantra](https://yantra.nz/): His consultancy — cloud architecture, DevOps, API integration, data engineering and AI
+- [GitHub](https://github.com/sailendhran): Code
+- [LinkedIn](https://www.linkedin.com/in/sailendhran/): Professional profile
+
+## Optional
+
+- [Sitemap](https://sailendhran.in/sitemap.xml)
